@@ -1,0 +1,5 @@
+MatchLab 8 — installation sur iPhone
+1. Mets ce dossier en ligne en HTTPS (GitHub Pages ou Netlify, gratuit).
+2. Ouvre l'adresse dans Safari sur l'iPhone.
+3. Partager -> "Sur l'écran d'accueil".
+Mise à jour : remplace index.html en ligne ; l'app se met à jour à la prochaine ouverture avec réseau.

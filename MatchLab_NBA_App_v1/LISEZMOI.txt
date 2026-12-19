@@ -1,0 +1,6 @@
+MatchLab NBA 1.0 - installation iPhone
+1. Publie le contenu de ce dossier sur une adresse HTTPS (GitHub Pages, Netlify...).
+   Conseil : un dossier séparé de MatchLab foot (ex. /nba/) pour avoir deux icônes distinctes.
+2. Ouvre l'adresse dans Safari > Partager > Sur l'écran d'accueil.
+Cotes rapides : 1 (domicile) 2 (extérieur) [handicap domicile cote cote] [total plus moins]
+Ex. : 1,45 2,85 -5,5 1,91 1,91 226,5 1,90 1,90
